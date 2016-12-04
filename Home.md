@@ -7,3 +7,5 @@ https://gtwprog.herokuapp.com/ Ссылка на проект в heroku.
 
 
 1) Нужно разделить выделение мест для посещения и назначения их на дни.
+
+http://django-recommends.readthedocs.io/en/latest/ рекомендательная система для Django
