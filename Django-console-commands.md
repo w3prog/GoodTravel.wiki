@@ -31,3 +31,6 @@ URL проекта - http://localhost:8000
 
 ### Синхронизирует состояние базы данных с текущим состоянием моделей и миграций
 `python manage.py migrate`
+
+### Загрузка данных в базу с помощью фикстур
+`python manage.py loaddata name_file`
